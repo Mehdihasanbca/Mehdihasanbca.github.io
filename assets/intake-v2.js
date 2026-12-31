@@ -69,24 +69,22 @@
       }
       if (!await verifyJob() || !form.reportValidity()) return;
       if (selected !== file?.files[0]) return report('The attachment changed. Review it and try again.',true);
-      const ref = 'AVC-' + crypto.randomUUID().slice(0,8).toUpperCase();
-      form.elements._subject.value = form.dataset.intake + ' / ' + ref;
-      if (selected) {
-        // Use native multipart so the provider can process the file and any challenge.
-        report('Continue on FormSubmit to finish sending your CV. Keep this enquiry code: ' + ref);
-        HTMLFormElement.prototype.submit.call(form);
-        return;
-      }
       caption.nodeValue = 'Sending…';
-      const body = Object.fromEntries(new FormData(form));
-      delete body.attachment;
-      const response = await fetch(form.action.replace('formsubmit.co/','formsubmit.co/ajax/'), {
-        method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json'},
-        body:JSON.stringify(body), signal:AbortSignal.timeout(20000)
-      });
-      if (!response.ok || ![true,'true'].includes((await response.json()).success)) throw Error();
-      form.hidden = true;
-      report('FormSubmit accepted your enquiry for delivery. Save this reference: ' + ref + '. AVC will need to review it before confirming any next step.');
+      const response=await fetch(form.action,{method:'POST',body:new FormData(form),credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(45000)});
+      if(!response.ok)throw Error();
+      const {id,key}=await response.json();
+      if(!id||!key)throw Error();
+      form.hidden=true;
+      report(({hi:'अनुरोध मिला। अपनी निजी कुंजी अभी सुरक्षित रखें। इसे साझा न करें।',ar:'تم استلام الطلب. احتفظ بالمفتاح الخاص الآن ولا تشاركه.'})[form.lang]||'Received. Save your private key now. Do not share it.');
+      const receipt=document.createElement('p');
+      receipt.dir='ltr';receipt.style.overflowWrap='anywhere';
+      receipt.textContent=id+' · '+key;
+      const save=document.createElement('a'),track=document.createElement('a');
+      save.href=URL.createObjectURL(new Blob([receipt.textContent+'\n'+new URL('/track',form.action)],{type:'text/plain'}));
+      save.download=id+'.txt';save.textContent='Save key ↓';
+      track.href=new URL('/track',form.action);track.textContent='Track status ↗';track.rel='noreferrer';
+      feedback.append(receipt,save,' · ',track);
+      form.reset();
     } catch {
       report('Delivery could not be confirmed. Your entries are still here. Check with AVC before resending or email info@assignmentvenuecentre.me.',true);
     } finally {
@@ -138,11 +136,11 @@
   };
   for (const legend of form.querySelectorAll('legend')) save(legend.firstChild,groups[legend.textContent]);
   const consent = form.querySelector('.consent span');
-  save(consent.firstChild,['मैं सहमत हूँ कि FormSubmit के ज़रिए मेरी जानकारी इस अनुरोध और आगे के संपर्क के लिए AVC को भेजी जाए। मैंने यह पढ़ा है — ','أوافق على إرسال بياناتي عبر FormSubmit إلى AVC لمعالجة طلبي والمتابعة. قرأت ']);
+  save(consent.firstChild,['मैं सहमत हूँ कि AVC RecruitOS के ज़रिए मेरी जानकारी इस अनुरोध और आगे के संपर्क के लिए AVC को भेजी जाए। मैंने यह पढ़ा है — ','أوافق على إرسال بياناتي عبر AVC RecruitOS إلى AVC لمعالجة طلبي والمتابعة. قرأت ']);
   save(consent.querySelector('a').firstChild,['गोपनीयता नीति','سياسة الخصوصية']);
   const note = form.querySelector('small');
-  if (note) save(note.firstChild,['पासपोर्ट नंबर, बैंक की जानकारी या पहचान पत्र न भेजें। सीवी लगाने पर FormSubmit पर प्रक्रिया पूरी करें और पुष्टि का इंतज़ार करें।','لا ترسل رقم الجواز أو بيانات البنك أو وثائق الهوية. عند إرفاق السيرة الذاتية أكمل الإرسال عبر FormSubmit وانتظر التأكيد.']);
-  save(form.querySelector('button').firstChild,['भेजें →','إرسال ←']);
+  if (note) save(note.firstChild,['पासपोर्ट नंबर, बैंक की जानकारी या पहचान पत्र न भेजें। सीवी के सुझाव आपके डिवाइस पर पढ़े जाते हैं।','لا ترسل رقم الجواز أو بيانات البنك أو وثائق الهوية. تتم قراءة اقتراحات السيرة الذاتية على جهازك.']);
+  save(form.querySelector('button[type=submit]').firstChild,['भेजें →','إرسال ←']);
   languages.onchange = () => {
     form.lang = languages.value;
     form.dir = form.lang === 'ar' ? 'rtl' : 'ltr';
