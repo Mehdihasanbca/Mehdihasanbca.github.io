@@ -1,16 +1,22 @@
+// Keep shared navigation and assets rooted correctly on nested articles.
+const avcAssetRoot = new URL('.', document.currentScript.src);
+const avcSiteRoot = new URL('../', avcAssetRoot);
+document.querySelectorAll('img[src$="avc-logo.png"]').forEach(img => {
+  img.src = new URL('avc-v2.svg', avcAssetRoot).href;
+});
 const navToggle=document.querySelector('[data-nav-toggle]');
 const siteNav=document.querySelector('[data-site-nav]');
 
-const loadStyle=(needle,href)=>{if(document.querySelector(`link[href*="${needle}"]`))return;const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.appendChild(link)};
+const loadStyle=(needle,href)=>{if(document.querySelector(`link[href*="${needle}"]`))return;const link=document.createElement('link');link.rel='stylesheet';link.href=new URL(href,avcSiteRoot).href;document.head.appendChild(link)};
 loadStyle('company.css','assets/company.css?v=20260807');
 loadStyle('phase8.css','assets/phase8.css?v=20260807');
 loadStyle('avc-runtime.css','assets/avc-runtime.css?v=20260820-retired2');
 
-const loadScript=(needle,src)=>{if(document.querySelector(`script[src*="${needle}"]`))return;const s=document.createElement('script');s.src=src;s.defer=true;document.body.appendChild(s)};
+const loadScript=(needle,src)=>{if(document.querySelector(`script[src*="${needle}"]`))return;const s=document.createElement('script');s.src=new URL(src,avcSiteRoot).href;s.defer=true;document.body.appendChild(s)};
 loadScript('avc-quickbot.js','assets/avc-quickbot.js?v=20260926-q1');
 
 const current=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-const isHome=current==='index.html';
+const isHome=current==='index.html' && !location.pathname.match(/\/(blog|interview-checklists)\//);
 const isGuidePage=current==='guides.html'||current.startsWith('guide-')||current==='editorial-policy.html';
 const syncHeaderHeight=()=>{const top=document.querySelector('.topbar')?.offsetHeight||0;const head=document.querySelector('.site-header')?.offsetHeight||0;document.documentElement.style.setProperty('--avc-header-height',`${top+head}px`)};
 
@@ -21,8 +27,8 @@ if(topbarLinks){
 }
 
 if(siteNav){
-  const navItems=[['./','Home','index.html'],['about.html','About AVC','about.html'],['services.html','Services','services.html'],['jobs.html','Jobs','jobs.html'],['guides.html','Guides','guides.html'],['resources.html','Resources','resources.html'],['trust-center.html','Trust','trust-center.html'],['contact.html','Contact','contact.html']];
-  siteNav.innerHTML=navItems.map(([href,label,key])=>`<a href="${href}"${(current===key||(key==='guides.html'&&isGuidePage))?' aria-current="page"':''}>${label}</a>`).join('');
+  const navItems=[['./','Home','index.html'],['about.html','About AVC','about.html'],['services.html','Services','services.html'],['jobs.html','Find jobs','jobs.html'],['employers.html','Employers','employers.html'],['guides.html','Guides','guides.html'],['trust-center.html','Trust','trust-center.html'],['contact.html','Contact','contact.html']];
+  siteNav.innerHTML=navItems.map(([href,label,key])=>`<a href="${new URL(href,avcSiteRoot).href}"${(current===key||(key==='guides.html'&&isGuidePage))?' aria-current="page"':''}>${label}</a>`).join('');
   siteNav.setAttribute('aria-label','Primary navigation');
 }
 
@@ -87,15 +93,15 @@ const trustSection=document.querySelector('#trust');if(trustSection&&!trustSecti
 const footer=document.querySelector('.footer');
 if(footer){
   const container=footer.querySelector('.container');
-  if(container&&!footer.querySelector('.footer-grid')){const grid=document.createElement('div');grid.className='footer-grid';grid.innerHTML=`<div class="footer-brand"><img src="assets/avc-logo.png" alt="Assignment Venue Center official logo"><p>Recruitment support for candidates, employers and recruitment partners.</p></div><div><h3>Company</h3><div class="footer-links"><a href="about.html">About AVC</a><a href="company-verification.html">Company verification</a><a href="office.html">Office</a><a href="media.html">Media</a><a href="brochure.html">Company brochure</a><a href="editorial-policy.html">Editorial policy</a></div></div><div><h3>Services & information</h3><div class="footer-links"><a href="services.html">All services</a><a href="jobs.html">Jobs</a><a href="guides.html">Guides</a><a href="candidates.html">Candidates</a><a href="employers.html">Employers</a><a href="partners.html">Recruitment partners</a><a href="resources.html">Resources & Tools</a><a href="knowledge.html">Knowledge & FAQ</a></div></div><div><h3>Trust & legal</h3><div class="footer-links"><a href="trust-center.html">Trust Center</a><a href="fraud-safety.html">Fraud safety</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></div></div>`;container.prepend(grid)}
+  if(container&&!footer.querySelector('.footer-grid')){const grid=document.createElement('div');grid.className='footer-grid';grid.innerHTML=`<div class="footer-brand"><img src="assets/avc-v2.svg" alt="Assignment Venue Center official logo"><p>Recruitment support for candidates, employers and recruitment partners.</p></div><div><h3>Company</h3><div class="footer-links"><a href="about.html">About AVC</a><a href="company-verification.html">Company verification</a><a href="office.html">Office</a><a href="media.html">Media</a><a href="brochure.html">Company brochure</a><a href="editorial-policy.html">Editorial policy</a></div></div><div><h3>Services & information</h3><div class="footer-links"><a href="services.html">All services</a><a href="jobs.html">Jobs</a><a href="guides.html">Guides</a><a href="candidates.html">Candidates</a><a href="employers.html">Employers</a><a href="partners.html">Recruitment partners</a><a href="resources.html">Resources & Tools</a><a href="knowledge.html">Knowledge & FAQ</a></div></div><div><h3>Trust & legal</h3><div class="footer-links"><a href="trust-center.html">Trust Center</a><a href="fraud-safety.html">Fraud safety</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></div></div>`;container.prepend(grid)}
   const footerCompanyHeading=[...footer.querySelectorAll('h3')].find(el=>el.textContent.trim().toLowerCase()==='company');
-  if(footerCompanyHeading){const links=footerCompanyHeading.nextElementSibling;if(links?.classList.contains('footer-links')){[['about.html','About AVC'],['company-verification.html','Company verification'],['office.html','Office'],['media.html','Media'],['brochure.html','Company brochure'],['editorial-policy.html','Editorial policy'],['resources.html','Resources & Tools'],['knowledge.html','Knowledge & FAQ']].forEach(([href,label])=>{if(!links.querySelector(`a[href="${href}"]`)){const link=document.createElement('a');link.href=href;link.textContent=label;links.appendChild(link)}})}}
+  if(footerCompanyHeading){const links=footerCompanyHeading.nextElementSibling;if(links?.classList.contains('footer-links')){[['about.html','About AVC'],['company-verification.html','Company verification'],['office.html','Office'],['media.html','Media'],['brochure.html','Company brochure'],['editorial-policy.html','Editorial policy'],['resources.html','Resources & Tools'],['knowledge.html','Knowledge & FAQ']].forEach(([href,label])=>{if(!links.querySelector(`a[href="${href}"]`)){const link=document.createElement('a');link.href=new URL(href,avcSiteRoot).href;link.textContent=label;links.appendChild(link)}})}}
   const footerServicesHeading=[...footer.querySelectorAll('h3')].find(el=>el.textContent.trim().toLowerCase().startsWith('services'));
   if(footerServicesHeading){const links=footerServicesHeading.nextElementSibling;if(links?.classList.contains('footer-links')&&!links.querySelector('a[href="guides.html"]')){const link=document.createElement('a');link.href='guides.html';link.textContent='Guides';links.prepend(link)}}
   if(container&&!footer.querySelector('.global-contact-strip')){const strip=document.createElement('div');strip.className='global-contact-strip';strip.innerHTML=`<strong>Assignment Venue Center</strong><a href="tel:+919473286356">+91 9473286356</a><a href="mailto:info@assignmentvenuecentre.me">info@assignmentvenuecentre.me</a><span>Kamtaul Road, Madhupur, Tekatar, Darbhanga, Bihar - 847306</span>`;container.appendChild(strip)}
 }
 
-if(!document.querySelector('script[data-avc-seo-loader]')){const seo=document.createElement('script');seo.src='assets/seo.js?v=20260818-t1';seo.defer=true;seo.dataset.avcSeoLoader='true';document.head.appendChild(seo)}
+if(!document.querySelector('script[data-avc-seo-loader]')){const seo=document.createElement('script');seo.src=new URL('assets/seo.js?v=20260818-t1',avcSiteRoot).href;seo.defer=true;seo.dataset.avcSeoLoader='true';document.head.appendChild(seo)}
 
 if(current==='candidates.html'){
   const actions=document.querySelector('.about-hero .hero-actions');
@@ -126,3 +132,10 @@ const copyValue=async chip=>{
 
 document.addEventListener('click',e=>{const chip=e.target.closest('[data-copy]');if(chip)copyValue(chip)});
 document.addEventListener('keydown',e=>{const chip=e.target.closest?.('[data-copy]');if(!chip||!['Enter',' '].includes(e.key))return;e.preventDefault();copyValue(chip)});
+// Resolve generated navigation relative to the website on nested guide pages.
+document.querySelectorAll('.footer a[href],.footer img[src],.topbar a[href],.site-header a[href]').forEach(node=>{
+  const key = node.tagName === 'IMG' ? 'src' : 'href';
+  const value = node.getAttribute(key);
+  if (/^(?:[a-z0-9-]+[.]html|assets[/]|blog[/]|interview-checklists[/])/.test(value))
+    node.setAttribute(key, new URL(value, avcSiteRoot).href);
+});
