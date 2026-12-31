@@ -1,6 +1,6 @@
 AVC Phase 12 search growth readiness
 status: success
-live_ok: 26
+live_ok: 80
 live_fail: 0
 failures: 0
 AVC search ownership verification
@@ -19,19 +19,73 @@ https://assignmentvenuecentre.me/document-guidance.html -> 200
 https://assignmentvenuecentre.me/interview-coordination.html -> 200
 https://assignmentvenuecentre.me/employer-manpower-support.html -> 200
 https://assignmentvenuecentre.me/jobs.html -> 200
+https://assignmentvenuecentre.me/guides.html -> 200
+https://assignmentvenuecentre.me/guide-overseas-job-verification.html -> 200
+https://assignmentvenuecentre.me/guide-gulf-job-application-checklist.html -> 200
+https://assignmentvenuecentre.me/guide-gulf-cv-work-video.html -> 200
+https://assignmentvenuecentre.me/guide-recruitment-fraud-red-flags.html -> 200
+https://assignmentvenuecentre.me/guide-employer-manpower-requirement.html -> 200
+https://assignmentvenuecentre.me/editorial-policy.html -> 200
+https://assignmentvenuecentre.me/resources.html -> 200
+https://assignmentvenuecentre.me/knowledge.html -> 200
+https://assignmentvenuecentre.me/candidate-readiness.html -> 200
+https://assignmentvenuecentre.me/access.html -> 200
 https://assignmentvenuecentre.me/candidates.html -> 200
 https://assignmentvenuecentre.me/employers.html -> 200
+https://assignmentvenuecentre.me/employer-requirement.html -> 200
 https://assignmentvenuecentre.me/partners.html -> 200
+https://assignmentvenuecentre.me/partner-enquiry.html -> 200
 https://assignmentvenuecentre.me/office.html -> 200
 https://assignmentvenuecentre.me/media.html -> 200
+https://assignmentvenuecentre.me/brochure.html -> 200
 https://assignmentvenuecentre.me/trust-center.html -> 200
 https://assignmentvenuecentre.me/contact.html -> 200
 https://assignmentvenuecentre.me/privacy.html -> 200
 https://assignmentvenuecentre.me/terms.html -> 200
+https://assignmentvenuecentre.me/need-skilled-manpower.html -> 200
+https://assignmentvenuecentre.me/employer-docket.html -> 200
+https://assignmentvenuecentre.me/sourcing-partner.html -> 200
+https://assignmentvenuecentre.me/guide-technical-trade-tests-interview-questions.html -> 200
+https://assignmentvenuecentre.me/post-submission.html -> 200
+https://assignmentvenuecentre.me/track.html -> 200
+https://assignmentvenuecentre.me/apply.html -> 200
 https://assignmentvenuecentre.me/disclaimer.html -> 200
 https://assignmentvenuecentre.me/fraud-safety.html -> 200
+https://assignmentvenuecentre.me/faq.html -> 200
+https://assignmentvenuecentre.me/blog/ -> 200
+https://assignmentvenuecentre.me/blog/how-to-verify-gulf-job-offer.html -> 200
+https://assignmentvenuecentre.me/success-stories.html -> 200
+https://assignmentvenuecentre.me/hire-workers.html -> 200
+https://assignmentvenuecentre.me/blog/electrician-gulf-jobs-bihar.html -> 200
+https://assignmentvenuecentre.me/blog/dubai-jobs-2026-salary-guide.html -> 200
+https://assignmentvenuecentre.me/blog/ecr-ecnr-passport-guide.html -> 200
+https://assignmentvenuecentre.me/blog/how-to-avoid-gulf-job-scams.html -> 200
+https://assignmentvenuecentre.me/electrician-jobs.html -> 200
+https://assignmentvenuecentre.me/welder-jobs.html -> 200
+https://assignmentvenuecentre.me/hvac-technician-jobs.html -> 200
+https://assignmentvenuecentre.me/plumber-jobs.html -> 200
+https://assignmentvenuecentre.me/scaffolder-jobs.html -> 200
+https://assignmentvenuecentre.me/pipe-fitter-jobs.html -> 200
+https://assignmentvenuecentre.me/hire-electricians.html -> 200
+https://assignmentvenuecentre.me/hire-welders.html -> 200
+https://assignmentvenuecentre.me/hire-hvac-technicians.html -> 200
+https://assignmentvenuecentre.me/hire-plumbers.html -> 200
+https://assignmentvenuecentre.me/gulf-jobs-darbhanga.html -> 200
+https://assignmentvenuecentre.me/gulf-jobs-madhubani.html -> 200
+https://assignmentvenuecentre.me/gulf-jobs-samastipur.html -> 200
+https://assignmentvenuecentre.me/gulf-jobs-muzaffarpur.html -> 200
+https://assignmentvenuecentre.me/gulf-jobs-patna.html -> 200
+https://assignmentvenuecentre.me/expected-salary-calculator.html -> 200
+https://assignmentvenuecentre.me/interview-checklists/ -> 200
+https://assignmentvenuecentre.me/interview-checklists/electrician-trade-test.html -> 200
+https://assignmentvenuecentre.me/interview-checklists/welder-trade-test.html -> 200
+https://assignmentvenuecentre.me/interview-checklists/hvac-interview-questions.html -> 200
+https://assignmentvenuecentre.me/interview-checklists/plumber-trade-test.html -> 200
+https://assignmentvenuecentre.me/blog/gamca-medical-test-guide.html -> 200
+https://assignmentvenuecentre.me/blog/electrician-gulf-interview-questions.html -> 200
+https://assignmentvenuecentre.me/blog/6g-welder-trade-test-guide.html -> 200
 https://assignmentvenuecentre.me/sitemap.xml -> 200
 https://assignmentvenuecentre.me/robots.txt -> 200
 https://assignmentvenuecentre.me/assets/measurement.js?v=20260807-p12 -> 200
 https://assignmentvenuecentre.me/assets/seo.js -> 200
-checked_at_utc: 2026-08-07T10:48:05Z
+checked_at_utc: 2026-12-31T15:26:48Z
