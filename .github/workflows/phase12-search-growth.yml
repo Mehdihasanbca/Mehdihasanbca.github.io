@@ -2,6 +2,7 @@ name: AVC Phase 12 Search Growth
 
 on:
   push:
+    branches: [main]
     paths:
       - 'phase12-trigger.txt'
       - 'scripts/phase12_search_growth.py'
@@ -89,13 +90,14 @@ jobs:
 
       - name: Commit Phase 12 build
         run: |
+          test "$GITHUB_REF" = refs/heads/main || exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add '*.html' sitemap.xml search-verification-status.txt phase12-static.txt
           if ! git diff --cached --quiet; then
             git commit -m "Apply AVC Phase 12 search growth metadata"
             git pull --rebase --autostash origin main
-            git push origin HEAD:main
+            git push origin HEAD:refs/heads/"$GITHUB_REF_NAME"
           fi
 
       - name: Wait for GitHub Pages and Cloudflare
@@ -138,11 +140,12 @@ jobs:
         if: always()
         run: |
           test -f phase12-status.txt || exit 0
+          test "$GITHUB_REF" = refs/heads/main || exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add phase12-status.txt
           if ! git diff --cached --quiet; then
             git commit -m "Record AVC Phase 12 search growth status"
             git pull --rebase --autostash origin main
-            git push origin HEAD:main
+            git push origin HEAD:refs/heads/"$GITHUB_REF_NAME"
           fi
