@@ -20,4 +20,4 @@ https://assignmentvenuecentre.me/assets/site.js -> 200; marker=yes
 https://assignmentvenuecentre.me/assets/measurement.js -> 200; marker=yes
 https://assignmentvenuecentre.me/sitemap.xml -> 200; marker=yes
 https://assignmentvenuecentre.me/admin/login -> 404; marker=yes
-checked_at_utc: 2026-08-07T12:07:37Z
+checked_at_utc: 2026-12-31T15:28:05Z
