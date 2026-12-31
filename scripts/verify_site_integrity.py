@@ -283,4 +283,29 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    import os
+    result = main()
+    if os.getenv("GITHUB_ACTIONS") and os.getenv("GITHUB_EVENT_NAME") == "pull_request":
+        import urllib.request
+        import urllib.error
+        origin = "https://assignmentvenuecentre.me"
+        url = "https://avc-recruitos-darbhanga.bushylaugh256.chatgpt.site"
+        with urllib.request.urlopen(url + "/track", timeout=20) as resp:
+            assert b"Private key" in resp.read(), "RecruitOS tracking page missing"
+        print("RecruitOS tracking reachable")
+        try:
+            urllib.request.urlopen(url + "/api/admin", timeout=20).close()
+        except urllib.error.HTTPError as exc:
+            assert exc.code in (401, 403), exc.code
+        else:
+            raise RuntimeError("Admin API should require sign-in")
+        print("RecruitOS admin protected")
+        req = urllib.request.Request(url + "/api/status", data=b"key=invalid", headers={"Origin": origin})
+        try:
+            urllib.request.urlopen(req, timeout=20).close()
+        except urllib.error.HTTPError as exc:
+            print("Status response", exc.code, exc.headers.get("Access-Control-Allow-Origin"))
+            assert exc.code == 404 and exc.headers.get("Access-Control-Allow-Origin") == origin
+        else:
+            raise RuntimeError("Invalid key accepted")
+    sys.exit(result)
