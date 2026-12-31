@@ -55,7 +55,7 @@ jobs:
           ready=no
           for i in $(seq 1 18); do
             body="$(curl -fsSL --connect-timeout 10 --max-time 25 "$base/" || true)"
-            if printf '%s' "$body" | grep -q 'avc-gridline-home.css?v=20260818-h1'; then
+            if printf '%s' "$body" | grep -q 'avc-gridline-home.css?v=20261230'; then
               ready=yes
               break
             fi
@@ -67,7 +67,7 @@ jobs:
         run: |
           set -euo pipefail
           base='https://assignmentvenuecentre.me'
-          for path in / /jobs.html /candidates.html /resources.html /trust-center.html /robots.txt /sitemap.xml /sitemap-jobs.xml /.well-known/security.txt; do
+          for path in / /apply.html /track.html /employer-requirement.html /assets/intake-v2.js /assets/avc-v2.svg /jobs.html /candidates.html /resources.html /trust-center.html /robots.txt /sitemap.xml /sitemap-jobs.xml /.well-known/security.txt; do
             code="$(curl -sS -L -o /dev/null -w '%{http_code}' --connect-timeout 12 --max-time 30 "$base$path" || true)"
             echo "$path -> $code"
             test "$code" = 200
