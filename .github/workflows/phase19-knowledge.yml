@@ -38,7 +38,7 @@ jobs:
           import json,re,sys
           r=Path('.'); failures=[]; warnings=[]
           html=(r/'knowledge.html').read_text(encoding='utf-8')
-          required=['Knowledge & FAQ Center','data-knowledge-search','data-knowledge-filter','FAQPage','Registration with AVC does not guarantee selection','registered Recruiting Agent','+91 9473286356','info@assignmentvenuecentre.me']
+          required=['Knowledge & FAQ Center','data-knowledge-search','data-knowledge-filter','FAQPage','Registration with AVC does not guarantee selection','registered Recruiting Agent','+91 9162530999','info@assignmentvenuecentre.me']
           for x in required:
               if x not in html: failures.append('knowledge.html missing '+x)
           if '<form' in html.lower(): failures.append('knowledge.html: form/data-submission UI not allowed')

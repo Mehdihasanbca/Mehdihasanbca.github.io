@@ -24,7 +24,7 @@ function Generate-CityPage ($filename, $city) {
       <p style="color:#94a3b8; font-size:16px; max-width:800px; margin:0 auto 24px;">Assignment Venue Center (AVC) provides verified overseas job opportunities for candidates from $city and surrounding areas. We operate under a strict zero-fee policy.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
         <a href="apply.html" class="button primary">Apply Free</a>
-        <a href="tel:+919473286356" class="button outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Call AVC Helpdesk</a>
+        <a href="tel:+919162530999" class="button outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Call AVC Helpdesk</a>
       </div>
     </div>
   </section>

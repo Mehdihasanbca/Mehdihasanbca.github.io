@@ -55,13 +55,28 @@ jobs:
           ready=no
           for i in $(seq 1 18); do
             body="$(curl -fsSL --connect-timeout 10 --max-time 25 "$base/" || true)"
-            if printf '%s' "$body" | grep -q 'avc-gridline-home.css?v=20261230'; then
+            if grep -Fq 'avc-gridline-home.css?v=20261230' <<< "$body" && grep -Fq 'tel:+919162530999' <<< "$body"; then
               ready=yes
               break
             fi
             sleep 10
           done
           test "$ready" = yes
+      - name: Verify published AVC phone and WhatsApp links
+        shell: bash
+        run: |
+          set -euo pipefail
+          for page in index.html contact.html apply.html jobs.html track.html employer-requirement.html; do
+            for attempt in {1..12}; do
+              body="$(curl -fsSL --connect-timeout 10 --max-time 25 "https://assignmentvenuecentre.me/$page?check=$GITHUB_SHA-$attempt" || true)"
+              if grep -Fq 'tel:+919162530999' <<< "$body" && grep -Fq 'wa.me/919162530999' <<< "$body" && ! grep -Eq '94732[ -]?86356' <<< "$body"; then
+                echo "$page: call and WhatsApp links verified"
+                break
+              fi
+              if [ "$attempt" = 12 ]; then echo "::error::Check phone links on $page"; exit 1; fi
+              sleep 5
+            done
+          done
       - name: Verify core live endpoints and retired routes
         shell: bash
         run: |

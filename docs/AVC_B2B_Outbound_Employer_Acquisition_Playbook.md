@@ -57,7 +57,7 @@ Best regards,
 Assignment Venue Center (AVC)
 Darbhanga, Bihar, India
 Website: https://assignmentvenuecentre.me/need-skilled-manpower.html
-Direct WhatsApp / Mobile: +91 94732 86356
+Direct WhatsApp / Mobile: +91 9162530999
 ```
 
 ---
@@ -115,7 +115,7 @@ Warm regards,
 
 [Your Name]
 Assignment Venue Center (AVC)
-WhatsApp / Mobile: +91 94732 86356
+WhatsApp / Mobile: +91 9162530999
 ```
 
 ---

@@ -69,13 +69,13 @@ jobs:
               for n in needed:
                   if n not in t: failures.append(f'{p.name}: missing {n}')
               if 'http://' in t: failures.append(f'{p.name}: insecure http reference')
-              if '9162530999' in t: failures.append(f'{p.name}: old phone')
+              if '9473286356' in t: failures.append(f'{p.name}: old phone')
           tree=ET.parse('sitemap.xml'); root=tree.getroot(); ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
           urls=root.findall('s:url',ns)
           for u in urls:
               if u.find('s:lastmod',ns) is None: failures.append('sitemap url missing lastmod')
           seo=Path('assets/seo.js').read_text(encoding='utf-8')
-          for required in ['Assignment Venue Center','+91 9473286356','10AOVPH3197L1ZI','UDYAM-BR-10-0047094','ProfessionalService']:
+          for required in ['Assignment Venue Center','+91 9162530999','10AOVPH3197L1ZI','UDYAM-BR-10-0047094','ProfessionalService']:
               if required not in seo: failures.append(f'seo.js missing {required}')
           Path('phase12-static.txt').write_text(f'pages={pages}\nsitemap_urls={len(urls)}\nfailures={len(failures)}\n'+'\n'.join(failures),encoding='utf-8')
           if failures:

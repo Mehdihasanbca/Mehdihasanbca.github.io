@@ -28,14 +28,14 @@ jobs:
           from pathlib import Path
           import json,sys,xml.etree.ElementTree as ET
           r=Path('.');f=[]
-          checks={'brochure.html':['Official company brochure','Mehdi Hasan','10AOVPH3197L1ZI','UDYAM-BR-10-0047094','+91 9473286356','assets/qr-apply.svg','assets/qr-website.svg','Recruitment responsibility','Print / Save as PDF'],'assets/brochure.css':['@media print','size:A4','210mm','297mm'],'assets/brochure.js':['window.print','navigator.clipboard'],'assets/site.js':['brochure.html','Company brochure'],'assets/measurement.js':['company_brochure'],'assets/seo.js':["'brochure.html':'Company Brochure'"],'media.html':['Open company brochure','brochure.html']}
+          checks={'brochure.html':['Official company brochure','Mehdi Hasan','10AOVPH3197L1ZI','UDYAM-BR-10-0047094','+91 9162530999','assets/qr-apply.svg','assets/qr-website.svg','Recruitment responsibility','Print / Save as PDF'],'assets/brochure.css':['@media print','size:A4','210mm','297mm'],'assets/brochure.js':['window.print','navigator.clipboard'],'assets/site.js':['brochure.html','Company brochure'],'assets/measurement.js':['company_brochure'],'assets/seo.js':["'brochure.html':'Company Brochure'"],'media.html':['Open company brochure','brochure.html']}
           for p,needles in checks.items():
               body=(r/p).read_text(encoding='utf-8')
               for n in needles:
                   if n not in body:f.append(f'{p}: missing {n}')
           b=(r/'brochure.html').read_text(encoding='utf-8')
           if '<form' in b.lower():f.append('brochure.html: form found')
-          if '9162530999' in b:f.append('brochure.html: old phone')
+          if '9473286356' in b:f.append('brochure.html: old phone')
           for q in ['assets/qr-apply.svg','assets/qr-website.svg']:
               qbody=(r/q).read_text(encoding='utf-8')
               if '<svg' not in qbody or '<path' not in qbody:f.append(q+': invalid svg source')

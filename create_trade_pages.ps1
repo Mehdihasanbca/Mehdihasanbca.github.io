@@ -15,7 +15,7 @@ function Generate-TradePage ($filename, $title, $desc, $h1, $sub, $heroColor, $s
     
     if ($isEmployer) {
         $ctaButton = '<a href="hire-workers.html#employer-form" class="button primary">Request Pre-Screened Candidates</a>'
-        $secondaryButton = '<a href="tel:+919473286356" class="button outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Call AVC: +91 9473286356</a>'
+        $secondaryButton = '<a href="tel:+919162530999" class="button outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Call AVC: +91 9162530999</a>'
         $bottomCta = '<a href="hire-workers.html#employer-form" class="button primary" style="width:100%; text-align:center; display:block;">Submit Requirement Brief</a>'
     } else {
         $ctaButton = '<a href="apply.html" class="button primary">Apply Free - Zero Fee</a>'
