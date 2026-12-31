@@ -15,7 +15,7 @@ ALL_STATUSES = {'open', 'closing-soon', 'hold', 'closed'}
 SLUG_RE = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 REQUIRED_PUBLIC = ['id','slug','title','summary','country','category','status','publishedAt','lastVerifiedAt','validThrough']
 FORBIDDEN = [
-    '9162530999',
+    '9473286356',
     '100% job guarantee',
     'guaranteed visa',
     'government approved recruitment agency',

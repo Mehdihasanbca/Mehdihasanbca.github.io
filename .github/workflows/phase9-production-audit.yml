@@ -52,7 +52,7 @@ jobs:
             r'Government Approved Recruitment Agency', r'MEA Approved',
             r'100% Job Guarantee', r'Guaranteed Visa', r'\bCRM\b', r'\bERP\b'
           ]
-          old_phone='9162530999'; new_phone='9473286356'
+          old_phone='9473286356'; new_phone='9162530999'
           canonical_count=0; image_count=0; https_attr_count=0
 
           for f in html_files:
@@ -87,9 +87,9 @@ jobs:
             'CNAME':'assignmentvenuecentre.me',
             'robots.txt':'Sitemap: https://assignmentvenuecentre.me/sitemap.xml',
             '.well-known/security.txt':'Contact: mailto:info@assignmentvenuecentre.me',
-            'assets/seo.js':'+91 9473286356',
+            'assets/seo.js':'+91 9162530999',
             'company-verification.html':'UDYAM-BR-10-0047094',
-            'contact.html':'+91 9473286356',
+            'contact.html':'+91 9162530999',
             'trust-center.html':'10AOVPH3197L1ZI',
           }
           for path,marker in required.items():
@@ -128,7 +128,7 @@ jobs:
               if 'guarantee' not in content.lower(): warnings.append(f'{name}: no explicit no-guarantee wording found')
 
           seo=(ROOT/'assets/seo.js').read_text(encoding='utf-8')
-          for marker in ['Assignment Venue Center','+91 9473286356','10AOVPH3197L1ZI','UDYAM-BR-10-0047094','847306']:
+          for marker in ['Assignment Venue Center','+91 9162530999','10AOVPH3197L1ZI','UDYAM-BR-10-0047094','847306']:
               if marker not in seo: failures.append(f'SEO schema missing {marker}')
 
           def curl_code(url, retries=6):

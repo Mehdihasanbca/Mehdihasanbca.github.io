@@ -41,11 +41,11 @@
 
   const graph=[{
     '@type':['Organization','ProfessionalService'],'@id':orgId,name:'Assignment Venue Center',alternateName:'AVC',url:base,
-    logo:{'@type':'ImageObject',url:officialLogo},image:officialLogo,email:'info@assignmentvenuecentre.me',telephone:'+91 9473286356',taxID:'10AOVPH3197L1ZI',
+    logo:{'@type':'ImageObject',url:officialLogo},image:officialLogo,email:'info@assignmentvenuecentre.me',telephone:'+91 9162530999',taxID:'10AOVPH3197L1ZI',
     identifier:[{'@type':'PropertyValue',name:'Udyam Registration',value:'UDYAM-BR-10-0047094'}],
     founder:{'@type':'Person',name:'Mehdi Hasan',jobTitle:'Founder & Business Head'},
     address:{'@type':'PostalAddress',streetAddress:'Ground Floor, Assignment Venue Center, Kamtaul Road, Madhupur, Tekatar',addressLocality:'Darbhanga',addressRegion:'Bihar',postalCode:'847306',addressCountry:'IN'},
-    contactPoint:{'@type':'ContactPoint',telephone:'+91 9473286356',email:'info@assignmentvenuecentre.me',contactType:'business enquiries',areaServed:'IN'},
+    contactPoint:{'@type':'ContactPoint',telephone:'+91 9162530999',email:'info@assignmentvenuecentre.me',contactType:'business enquiries',areaServed:'IN'},
     description:'Candidate sourcing, recruitment support, application coordination, interview coordination, document readiness and manpower coordination.',
     sameAs:['https://www.youtube.com/@AssignmentvenueCentre','https://www.facebook.com/assignmentvenuecentre','https://www.linkedin.com/in/mehdihasan-avc/','https://whatsapp.com/channel/0029Vb7mJuWF1YlQJ0sKSn06']
   },{'@type':'WebSite','@id':base+'#website',url:base,name:'Assignment Venue Center',alternateName:'AVC',publisher:{'@id':orgId},inLanguage:'en-IN'}];

@@ -1,6 +1,6 @@
 # AVC Weekly WhatsApp Channel & Community Broadcast Playbook
 **Official Channel Link**: [whatsapp.com/channel/0029Vb7mJuWF1YlQJ0sKSn06](https://whatsapp.com/channel/0029Vb7mJuWF1YlQJ0sKSn06)  
-**Official WhatsApp Helpdesk**: `+91 94732 86356`  
+**Official WhatsApp Helpdesk**: `+91 9162530999`  
 *Target: Drive 100+ Free Candidate Registrations per Month via Viral Community Distribution*
 
 ---
@@ -52,7 +52,7 @@ Google Map & Details: https://assignmentvenuecentre.me/
 
 📲 *APPLY / REGISTER FREE ON WHATSAPP:*
 Click link below to register your name immediately:
-👉 https://wa.me/919473286356?text=Hi%20AVC,%20I%20want%20to%20apply%20for%20Monday%20Vacancies.%20My%20Trade%20is:%20
+👉 https://wa.me/919162530999?text=Hi%20AVC,%20I%20want%20to%20apply%20for%20Monday%20Vacancies.%20My%20Trade%20is:%20
 
 ⚠️ *FRAUD WARNING:* AVC kisi bhi candidate se registration ya interview ke naam par 1 rupya bhi nahi leta. Fake agents se bachein!
 ```
@@ -82,7 +82,7 @@ Agar aap Gulf interview ya practical trade test ke liye taiyari kar rahe hain, t
 🔍 *Apna Gulf Salary & Eligibility 30 Second me Check Karein:*
 👉 https://assignmentvenuecentre.me/
 
-Kisi bhi madad ke liye AVC Helpline: +91 94732 86356
+Kisi bhi madad ke liye AVC Helpline: +91 9162530999
 ```
 
 ---
@@ -112,7 +112,7 @@ Sourcing skilled tradesmen for immediate visa processing:
 Company visa, medical allowance & ticket provided by employer.
 
 📲 *Apna Slot Confirm Karein WhatsApp Par:*
-👉 https://wa.me/919473286356?text=Hello%20AVC,%20I%20am%20coming%20for%20weekend%20trade%20test.%20My%20Trade%20is:%20
+👉 https://wa.me/919162530999?text=Hello%20AVC,%20I%20am%20coming%20for%20weekend%20trade%20test.%20My%20Trade%20is:%20
 
 Share this with skilled brothers looking for genuine Gulf jobs! 🤝
 ```
@@ -144,7 +144,7 @@ Kya unka apna physical trade testing venue hai ya wo hotel ke kamre me interview
 AVC Darbhanga me hum 100% transparent aur ₹0 fee policy par kaam karte hain.
 
 Agar koi vyakti AVC ka naam lekar aapse paise mange, to turant hamari legal compliance helpline par report karein:
-📞 WhatsApp / Call: +91 94732 86356
+📞 WhatsApp / Call: +91 9162530999
 🌐 Official Portal: https://assignmentvenuecentre.me/trust-center.html
 ```
 

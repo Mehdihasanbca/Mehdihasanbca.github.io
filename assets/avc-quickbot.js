@@ -232,7 +232,7 @@
       `Please tell me upcoming trade test and interview dates at Darbhanga venue.`
     );
 
-    const waLink = `https://wa.me/919473286356?text=${waText}`;
+    const waLink = `https://wa.me/919162530999?text=${waText}`;
     const applyUrl = `apply.html?trade=${encodeURIComponent(tradeData.name)}&source=quickbot`;
 
     contentArea.innerHTML = `

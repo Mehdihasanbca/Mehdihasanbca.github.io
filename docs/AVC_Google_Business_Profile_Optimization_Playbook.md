@@ -2,7 +2,7 @@
 
 **Business Name**: Assignment Venue Center (AVC)  
 **Location**: Kamtaul Road, Madhupur, Tekatar, Darbhanga, Bihar - 847306  
-**Primary Helpline**: +91 9473286356  
+**Primary Helpline**: +91 9162530999  
 **Website**: https://assignmentvenuecentre.me  
 **Target Milestone**: 20+ Genuine Reviews in 14 Days & Top 3 Local Map Pack Ranking  
 
@@ -40,7 +40,7 @@ Assignment Venue Center (AVC) is North Bihar's premier India-side recruitment co
 
 Our 2,500+ sq ft testing venue features calibrated Lincoln Electric 6G welding bays, 415V industrial switchgear MEP rigs, and air-conditioned delegation interview suites. 
 
-AVC strictly enforces a 100% Zero-Fee candidate intake policy in full compliance with the Emigration Act 1983. Registered under MSME (UDYAM-BR-10-0047094) and GST (10AOVPH3197L1ZI). Connect with us on +91 9473286356.
+AVC strictly enforces a 100% Zero-Fee candidate intake policy in full compliance with the Emigration Act 1983. Registered under MSME (UDYAM-BR-10-0047094) and GST (10AOVPH3197L1ZI). Connect with us on +91 9162530999.
 ```
 
 ---
@@ -85,7 +85,7 @@ Place an acrylic stand on the Darbhanga reception counter:
 >  
 > धन्यवाद!  
 > **मेहदी हसन & AVC टीम, दरभंगा**  
-> 📞 +91 9473286356
+> 📞 +91 9162530999
 
 ### C. B2B Client Delegation Review Request Template
 *Trigger: Sent to visiting HR managers / recruiting agents upon completion of their hiring drive.*
@@ -111,6 +111,6 @@ Place an acrylic stand on the Darbhanga reception counter:
 | Week | Post Type | Photo / Media | Post Copy & Keywords | Call-to-Action (CTA) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Week 1** | **Facility Showcase** | Photo of Lincoln 6G Welding Bay | "Certified 6G TIG & ARC Pipe Welding testing bays at AVC Darbhanga. Calibrated equipment ready for overseas delegation assessments. Zero fees for candidates." | **Learn More** (`need-skilled-manpower.html`) |
-| **Week 2** | **Statutory Fraud Alert** | Graphic: Stop & Verify Warning | "अलर्ट: AVC किसी भी उम्मीदवार से नौकरी या इंटरव्यू के नाम पर 1 रुपया भी नहीं लेता। किसी भी कॉल को हमारी वेबसाइट पर वेरीफाई करें।" | **Call Now** (`+919473286356`) |
+| **Week 2** | **Statutory Fraud Alert** | Graphic: Stop & Verify Warning | "अलर्ट: AVC किसी भी उम्मीदवार से नौकरी या इंटरव्यू के नाम पर 1 रुपया भी नहीं लेता। किसी भी कॉल को हमारी वेबसाइट पर वेरीफाई करें।" | **Call Now** (`+919162530999`) |
 | **Week 3** | **Active Demands** | Roster Graphic: Saudi Electricians (DMD-SA-0001) | "Urgent requirement for Saudi Arabia: 30 Building Electricians. SAR 1,800–2,500 + OT + Free Food & Accommodation. Register 100% free at our Darbhanga center." | **Sign Up** (`apply.html`) |
 | **Week 4** | **Employer Case Study** | Photo of AC Delegation Suite | "Successfully mobilized 25 HVAC & MEP technicians for GCC infrastructure project. Turnaround SLA: 24 days from trade test to flight mobilization." | **Book Appointment** (`employer-requirement.html`) |

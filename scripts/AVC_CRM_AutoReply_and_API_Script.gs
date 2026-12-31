@@ -4,7 +4,7 @@
  * ============================================================================
  * Official Workspace: Darbhanga, Bihar - 847306, India
  * Domain: assignmentvenuecentre.me | Email: info@assignmentvenuecentre.me
- * Founder & Head: Mehdi Hasan (+91 9473286356)
+ * Founder & Head: Mehdi Hasan (+91 9162530999)
  *
  * This Google Apps Script powers:
  * 1. Automatic Google Form & Webhook Ingestion
@@ -21,7 +21,7 @@
 const AVC_CONFIG = {
   adminEmail: "info@assignmentvenuecentre.me",
   backupAdminEmail: "avcgulf@gmail.com",
-  adminPhone: "+91 9473286356",
+  adminPhone: "+91 9162530999",
   companyName: "Assignment Venue Center (AVC)",
   venueAddress: "Ground Floor, Kamtaul Road, Madhupur, Tekatar, Darbhanga, Bihar - 847306, India",
   websiteUrl: "https://assignmentvenuecentre.me",

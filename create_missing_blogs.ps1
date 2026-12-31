@@ -104,8 +104,8 @@ $art5 = @"
       </nav>
       <div class="review-box">
         <strong>Free Medical Guidance</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -154,7 +154,7 @@ $art5 = @"
         <p>AVC provides 100% free guidance on document preparation and Gulf readiness. Never pay middlemen for medical guarantees.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Register Free with AVC</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20have%20questions%20regarding%20the%20GAMCA%20medical%20test." target="_blank" rel="noopener noreferrer" class="btn-wa">Ask Helpdesk on WhatsApp</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20have%20questions%20regarding%20the%20GAMCA%20medical%20test." target="_blank" rel="noopener noreferrer" class="btn-wa">Ask Helpdesk on WhatsApp</a>
         </div>
       </div>
     </article>
@@ -280,8 +280,8 @@ $art6 = @"
       </nav>
       <div class="review-box">
         <strong>Free Candidate Helpdesk</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -428,7 +428,7 @@ $art6 = @"
         <p>Register online for free. AVC charges ZERO FEES for candidate registration, skills testing, or client interviews.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Register Free (Rs. 0 Fee)</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20want%20to%20practice%20for%20an%20electrician%20interview." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp Helpdesk</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20want%20to%20practice%20for%20an%20electrician%20interview." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp Helpdesk</a>
         </div>
       </div>
     </article>
@@ -550,8 +550,8 @@ $art7 = @"
       </nav>
       <div class="review-box">
         <strong>Welding Test Desk</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -610,7 +610,7 @@ $art7 = @"
         <p>Assignment Venue Center in Darbhanga provides industrial Lincoln welding booths, pipe beveling equipment, and certified inspectors with zero candidate fees.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Register Free (Rs. 0 Fee)</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20am%20a%206G%20welder%20interested%20in%20client%20trade%20tests." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp Helpdesk</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20am%20a%206G%20welder%20interested%20in%20client%20trade%20tests." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp Helpdesk</a>
         </div>
       </div>
     </article>

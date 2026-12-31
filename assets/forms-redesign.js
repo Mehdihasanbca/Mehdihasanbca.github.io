@@ -348,7 +348,7 @@
           body: JSON.stringify({
             _subject: `New AVC Candidate Lead: ${fullName} (${trade}) - [${appRef}]`,
             _replyto: email || 'info@assignmentvenuecentre.me',
-            _autoresponse: `Dear ${fullName},\n\nThank you for registering with Assignment Venue Center (Ref: ${appRef}).\n\nTrade: ${trade}\nExperience: ${expTotal} (Gulf: ${expGulf})\nPassport: ${passport}\n\nYour application has been logged in our talent pool. Zero recruitment fee is charged at AVC under the Emigration Act 1983. Our sourcing team will contact you via WhatsApp (+91 ${cleanPhone}) before upcoming client interviews in Darbhanga.\n\nHelpline: +91 9473286356 / info@assignmentvenuecentre.me\nAssignment Venue Center, Darbhanga, Bihar.`,
+            _autoresponse: `Dear ${fullName},\n\nThank you for registering with Assignment Venue Center (Ref: ${appRef}).\n\nTrade: ${trade}\nExperience: ${expTotal} (Gulf: ${expGulf})\nPassport: ${passport}\n\nYour application has been logged in our talent pool. Zero recruitment fee is charged at AVC under the Emigration Act 1983. Our sourcing team will contact you via WhatsApp (+91 ${cleanPhone}) before upcoming client interviews in Darbhanga.\n\nHelpline: +91 9162530999 / info@assignmentvenuecentre.me\nAssignment Venue Center, Darbhanga, Bihar.`,
             token: appRef,
             name: fullName,
             phone: cleanPhone,
@@ -402,7 +402,7 @@ _I have completed 100% free registration on assignmentvenuecentre.me. Please rev
 
       const waBtn = document.getElementById('success-whatsapp-btn');
       if (waBtn) {
-        waBtn.href = `https://wa.me/919473286356?text=${encodeURIComponent(waText)}`;
+        waBtn.href = `https://wa.me/919162530999?text=${encodeURIComponent(waText)}`;
       }
 
       // Switch views
@@ -511,7 +511,7 @@ ${notes ? `\nADDITIONAL NOTES:\n${notes}\n` : ''}
       // WhatsApp Corporate Dispatch Link
       const waEmpBtn = document.getElementById('emp-whatsapp-btn');
       if (waEmpBtn) {
-        waEmpBtn.href = `https://wa.me/919473286356?text=${encodeURIComponent(briefText)}`;
+        waEmpBtn.href = `https://wa.me/919162530999?text=${encodeURIComponent(briefText)}`;
       }
 
       // Email Corporate Dispatch Link
@@ -593,7 +593,7 @@ ${notes ? `\nADDITIONAL NOTES:\n${notes}\n` : ''}
           body: JSON.stringify({
             _subject: `New AVC Employer Manpower Brief: ${companyName} (${country}) - [${reqRef}]`,
             _replyto: email || 'info@assignmentvenuecentre.me',
-            _autoresponse: `Dear ${repName || companyName},\n\nThank you for submitting your manpower requisition to Assignment Venue Center (Ref: ${reqRef}).\n\nRequisition Summary:\nCompany: ${companyName}\nAuthorized Contact: ${repName} (+91 ${cleanPhone})\nCountry of Deployment: ${country}\nIndustry: ${industry}\nTrades & Headcount: ${tradesHeadcount}\nInterview Mode: ${interviewMode}\nTimeline: ${timeline}\n\nOur Executive Director will contact you within 4 business hours to share candidate shortlists.\n\nExecutive Desk: +91 9473286356 / info@assignmentvenuecentre.me\nAssignment Venue Center, Darbhanga, Bihar.`,
+            _autoresponse: `Dear ${repName || companyName},\n\nThank you for submitting your manpower requisition to Assignment Venue Center (Ref: ${reqRef}).\n\nRequisition Summary:\nCompany: ${companyName}\nAuthorized Contact: ${repName} (+91 ${cleanPhone})\nCountry of Deployment: ${country}\nIndustry: ${industry}\nTrades & Headcount: ${tradesHeadcount}\nInterview Mode: ${interviewMode}\nTimeline: ${timeline}\n\nOur Executive Director will contact you within 4 business hours to share candidate shortlists.\n\nExecutive Desk: +91 9162530999 / info@assignmentvenuecentre.me\nAssignment Venue Center, Darbhanga, Bihar.`,
             token: reqRef,
             company: companyName,
             representative: repName,
@@ -674,7 +674,7 @@ ${notes ? `\nADDITIONAL NOTES:\n${notes}\n` : ''}
     const officialDirectory = [
       {
         type: 'phone',
-        key: '9473286356',
+        key: '9162530999',
         name: 'Mehdi Hasan',
         role: 'Founder & Operations Director',
         badge: 'Official AVC Operational Leadership Line'
@@ -752,7 +752,7 @@ ${notes ? `\nADDITIONAL NOTES:\n${notes}\n` : ''}
               <strong style="font-size:15px; display:block; color:#991b1b;">CAUTION: UNKNOWN / UNVERIFIED CONTACT</strong>
               <div style="margin:4px 0 6px; font-weight:700; color:#b91c1c;">"${raw}" is NOT an authorized AVC operational contact.</div>
               <p style="margin:0; font-size:12.5px; color:#7f1d1d; line-height:1.45;">
-                <strong>Fraud Alert:</strong> AVC never authorizes outside brokers, agents, or personal UPI numbers. Never pay any fee for overseas job guarantees or interview slips. Report this unauthorized contact to our official helpline at <strong>+91 9473286356</strong>.
+                <strong>Fraud Alert:</strong> AVC never authorizes outside brokers, agents, or personal UPI numbers. Never pay any fee for overseas job guarantees or interview slips. Report this unauthorized contact to our official helpline at <strong>+91 9162530999</strong>.
               </p>
             </div>
           </div>
@@ -822,7 +822,7 @@ ${notes ? `\nADDITIONAL NOTES:\n${notes}\n` : ''}
               <p style="font-size:12.5px; color:#064e3b; margin:0 0 10px; line-height:1.5;">
                 Your candidate profile is active in AVC Darbhanga's sourcing pool. Sourcing coordinators are actively matching your qualifications with upcoming Gulf employer interview delegations.
               </p>
-              <a href="https://wa.me/919473286356?text=${encodeURIComponent('Hi AVC, I am registered candidate ' + foundRecord.fullName + ' [Ref: ' + foundRecord.token + ']. Please update me regarding client interview schedules for ' + foundRecord.trade)}" target="_blank" rel="noopener noreferrer" class="button" style="background:#25D366; color:#fff; border:none; padding:6px 14px; font-size:12px; font-weight:700; display:inline-flex; align-items:center; gap:6px;">
+              <a href="https://wa.me/919162530999?text=${encodeURIComponent('Hi AVC, I am registered candidate ' + foundRecord.fullName + ' [Ref: ' + foundRecord.token + ']. Please update me regarding client interview schedules for ' + foundRecord.trade)}" target="_blank" rel="noopener noreferrer" class="button" style="background:#25D366; color:#fff; border:none; padding:6px 14px; font-size:12px; font-weight:700; display:inline-flex; align-items:center; gap:6px;">
                 <span>💬</span><span>Check Live Update on WhatsApp</span>
               </a>
             </div>
@@ -847,7 +847,7 @@ ${notes ? `\nADDITIONAL NOTES:\n${notes}\n` : ''}
             <div style="background:#ffffff; border:1px solid #a7f3d0; border-radius:6px; padding:10px 12px; font-size:12px; color:#134e4a; margin-bottom:10px;">
               <strong>Next Action:</strong> Keep your registered WhatsApp number active. Official notifications with interview dates and venue reporting tokens are sent 3-5 days before client delegations arrive at Darbhanga.
             </div>
-            <a href="https://wa.me/919473286356?text=${encodeURIComponent('Hi AVC, I want to verify my application status for query: ' + q)}" target="_blank" rel="noopener noreferrer" class="button" style="background:#25D366; color:#fff; border:none; padding:6px 14px; font-size:12px; font-weight:700; display:inline-flex; align-items:center; gap:6px;">
+            <a href="https://wa.me/919162530999?text=${encodeURIComponent('Hi AVC, I want to verify my application status for query: ' + q)}" target="_blank" rel="noopener noreferrer" class="button" style="background:#25D366; color:#fff; border:none; padding:6px 14px; font-size:12px; font-weight:700; display:inline-flex; align-items:center; gap:6px;">
               <span>💬</span><span>Connect with Helpdesk on WhatsApp</span>
             </a>
           </div>
@@ -972,7 +972,7 @@ Guide: ${guideName}
 Issued To: ${name} (${trade})
 Date: ${new Date().toLocaleDateString('en-IN')}
 Website: https://assignmentvenuecentre.me
-Helpline: +91 9473286356
+Helpline: +91 9162530999
 ======================================================
 
 KEY PREPARATION RULES FOR GULF TECHNICAL INTERVIEW DRIVES:
@@ -1013,7 +1013,7 @@ https://assignmentvenuecentre.me/apply.html
 
         // Dispatch WhatsApp follow-up link
         const waText = encodeURIComponent(`Hello AVC Team, I just downloaded the ${guideName} for my trade (${trade}). My name is ${name}. Please keep me updated regarding upcoming interview drives.`);
-        window.open(`https://wa.me/919473286356?text=${waText}`, '_blank');
+        window.open(`https://wa.me/919162530999?text=${waText}`, '_blank');
       });
     }
   }
@@ -1128,7 +1128,7 @@ https://assignmentvenuecentre.me/apply.html
       if (btnApply) btnApply.href = applyUrl;
 
       const waMsg = encodeURIComponent(`Hi AVC Coordinators, I checked my eligibility on your website for ${profile.title} (${countryKey.toUpperCase()}) with ${expKey} experience. When is the next interview drive in Darbhanga?`);
-      if (btnWa) btnWa.href = `https://wa.me/919473286356?text=${waMsg}`;
+      if (btnWa) btnWa.href = `https://wa.me/919162530999?text=${waMsg}`;
     }
 
     matcherTrade.addEventListener('change', recalculateMatcher);

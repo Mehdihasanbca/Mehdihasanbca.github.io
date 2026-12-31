@@ -84,7 +84,7 @@ jobs:
               blob=json.dumps(j,ensure_ascii=False).lower()
               for token in forbidden:
                   if token in blob: failures.append(f'{jid}: forbidden placeholder/guarantee phrase: {token}')
-              if '9162530999' in blob: failures.append(f'{jid}: old AVC phone number present')
+              if '9473286356' in blob: failures.append(f'{jid}: old AVC phone number present')
               posted=iso(j.get('publishedAt'),'publishedAt',jid)
               verified=iso(j.get('lastVerifiedAt'),'lastVerifiedAt',jid)
               expiry=iso(j.get('validThrough'),'validThrough',jid)

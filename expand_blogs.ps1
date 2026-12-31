@@ -111,8 +111,8 @@ $art1 = @"
       </nav>
       <div class="review-box">
         <strong>Free Candidate Helpdesk</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -223,7 +223,7 @@ $art1 = @"
         <p>Register online for free or visit our physical center in Darbhanga to verify open mandates.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Apply Free (Rs. 0 Fee)</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20read%20the%20Dubai%20Salary%20Guide%20and%20want%20to%20register." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp AVC Helpdesk</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20read%20the%20Dubai%20Salary%20Guide%20and%20want%20to%20register." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp AVC Helpdesk</a>
         </div>
       </div>
     </article>
@@ -345,8 +345,8 @@ $art2 = @"
       </nav>
       <div class="review-box">
         <strong>Free Document Helpdesk</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -412,7 +412,7 @@ $art2 = @"
         <p>AVC conducts transparent, employer-witnessed trade evaluations in Darbhanga with zero fees.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Apply Free (Rs. 0 Fee)</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20have%20a%20question%20about%20my%20passport%20ECR%20status." target="_blank" rel="noopener noreferrer" class="btn-wa">Ask on WhatsApp</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20have%20a%20question%20about%20my%20passport%20ECR%20status." target="_blank" rel="noopener noreferrer" class="btn-wa">Ask on WhatsApp</a>
         </div>
       </div>
     </article>
@@ -534,8 +534,8 @@ $art3 = @"
       </nav>
       <div class="review-box">
         <strong>Trade Test Coordinator</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -593,7 +593,7 @@ $art3 = @"
         <p>Register online for our candidate talent pool. We will notify you via WhatsApp when an electrical delegation visits Darbhanga.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Apply Free (Rs. 0 Fee)</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20am%20an%20electrician%20interested%20in%20Gulf%20interview%20drives." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp Helpdesk</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20am%20an%20electrician%20interested%20in%20Gulf%20interview%20drives." target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp Helpdesk</a>
         </div>
       </div>
     </article>
@@ -718,8 +718,8 @@ $art4 = @"
       </nav>
       <div class="review-box">
         <strong>Fraud Reporting Helpline</strong><br>
-        +91 9473286356<br>
-        <a href="https://wa.me/919473286356" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
+        +91 9162530999<br>
+        <a href="https://wa.me/919162530999" target="_blank" rel="noopener noreferrer" style="color:#d82032;font-weight:700">Chat on WhatsApp</a>
       </div>
     </aside>
 
@@ -821,7 +821,7 @@ $art4 = @"
         <p>Never pay middlemen. Join thousands of verified candidates who evaluate their skills legitimately through AVC.</p>
         <div class="article-cta-actions">
           <a href="../apply.html" class="btn-apply">Apply Free (Rs. 0 Fee)</a>
-          <a href="https://wa.me/919473286356?text=Hello%20AVC,%20I%20want%20to%20verify%20a%20suspicious%20job%20offer." target="_blank" rel="noopener noreferrer" class="btn-wa">Report / Verify on WhatsApp</a>
+          <a href="https://wa.me/919162530999?text=Hello%20AVC,%20I%20want%20to%20verify%20a%20suspicious%20job%20offer." target="_blank" rel="noopener noreferrer" class="btn-wa">Report / Verify on WhatsApp</a>
         </div>
       </div>
     </article>

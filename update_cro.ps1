@@ -40,8 +40,8 @@ $ctaBar = @"
         <h3 style="font-size:20px; color:#92400e; margin:0 0 16px;">Ready to Mobilize Skilled Indian Manpower?</h3>
         <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
           <a href="#employer-form" class="button primary" style="background:#b45309; color:#fff;">Request Candidate Pool</a>
-          <a href="tel:+919473286356" class="button outline" style="border-color:#b45309; color:#92400e;">Book Employer Call</a>
-          <a href="https://wa.me/919473286356?text=We%20want%20to%20schedule%20an%20Interview%20Drive%20in%20Bihar." class="button outline" style="border-color:#b45309; color:#92400e;">Schedule Interview Drive</a>
+          <a href="tel:+919162530999" class="button outline" style="border-color:#b45309; color:#92400e;">Book Employer Call</a>
+          <a href="https://wa.me/919162530999?text=We%20want%20to%20schedule%20an%20Interview%20Drive%20in%20Bihar." class="button outline" style="border-color:#b45309; color:#92400e;">Schedule Interview Drive</a>
         </div>
       </div>
 "@
