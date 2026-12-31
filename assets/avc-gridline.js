@@ -22,7 +22,7 @@
     'candidate-sourcing.html','application-coordination.html','cv-profile-support.html','document-guidance.html',
     'interview-coordination.html','employer-manpower-support.html','employer-requirement.html','partner-enquiry.html'
   ]);
-  if(!gridPages.has(page))return;
+  if(!gridPages.has(page) || (page==='index.html' && /[/](blog|interview-checklists)[/]/.test(location.pathname)))return;
 
   document.body.classList.add('avc-grid-ui');
 
