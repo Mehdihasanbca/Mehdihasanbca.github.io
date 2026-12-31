@@ -138,15 +138,28 @@ def live_check() -> int:
     live: list[str] = []
 
     checks = [
-        ("/jobs.html", "Current opportunities"),
-        ("/assets/jobs.js", "View vacancy details"),
+        ("/jobs.html", 'id="filters" role="search"'),
+        ("/assets/jobs.js", "View details"),
+        ("/apply.html", 'id="candidate-apply-form"'),
+        ("/track.html", 'id="status-request"'),
+        ("/employer-requirement.html", 'id="employer-requirement-form"'),
+        ("/assets/intake-v2.js", "form.reportValidity()"),
         ("/sitemap-jobs.xml", "<urlset"),
         ("/robots.txt", "sitemap-jobs.xml"),
     ]
     for path, marker in checks:
         try:
-            code, body = fetch_live(path)
-            ok = marker in body
+            # Pages may still be serving the previous release after the generator push.
+            for attempt in range(24):
+                code, body = fetch_live(path, attempts=2)
+                ok = marker in body
+                if ok and path == "/sitemap-jobs.xml":
+                    expected = {f"{BASE}/vacancies/{job['slug']}.html" for job in active}
+                    actual = {node.text for node in ET.fromstring(body).findall(".//{*}loc")}
+                    ok = actual == expected
+                if ok or attempt == 23:
+                    break
+                time.sleep(10)
             live.append(f"{BASE + path} -> {code}; marker={'yes' if ok else 'no'}")
             if not ok:
                 failures.append(f"{path}: expected marker missing")
