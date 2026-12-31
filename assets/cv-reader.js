@@ -1,11 +1,11 @@
 // PDF.js 5.4.624, Apache 2.0. Run only on the applicant's device.
 (() => {
- const form=document.querySelector('#candidate-apply-form')
+ const form=document.querySelector('#candidate-apply-form, #builder')
  if(!form)return
  const input=form.elements.attachment, box=document.createElement('div')
  box.className='wide';box.setAttribute('role','status')
  input.parentElement.after(box)
- const say=(en,hi,ar)=>({hi,ar}[form.lang]||en)
+ const say=(en,hi,ar)=>({hi,ar}[form.lang||document.documentElement.lang]||en)
  input.addEventListener('change',async()=>{
   const file=input.files[0]
   box.replaceChildren()
