@@ -16,17 +16,12 @@ def write(path: str, text: str) -> None:
 # available from the footer/company navigation.
 site_path = "assets/site.js"
 site = read(site_path)
-old_nav = "const navItems=[['./','Home','index.html'],['about.html','About AVC','about.html'],['services.html','Services','services.html'],['jobs.html','Jobs','jobs.html'],['office.html','Office','office.html'],['trust-center.html','Trust','trust-center.html'],['contact.html','Contact','contact.html']];"
-new_nav = "const navItems=[['./','Home','index.html'],['about.html','About AVC','about.html'],['services.html','Services','services.html'],['jobs.html','Jobs','jobs.html'],['access.html','Access','access.html'],['trust-center.html','Trust','trust-center.html'],['contact.html','Contact','contact.html']];"
-if old_nav in site:
-    site = site.replace(old_nav, new_nav, 1)
-elif new_nav not in site:
-    raise SystemExit("site.js primary navigation pattern not found")
-
-marker = "// Phase 16 access integration"
-if marker not in site:
-    site += f'''\n\n{marker}\nif(current==='candidates.html'){{\n  const actions=document.querySelector('.about-hero .hero-actions');\n  if(actions&&!actions.querySelector('a[href="access.html"]')){{const a=document.createElement('a');a.className='button secondary';a.href='access.html';a.textContent='Access Center';actions.appendChild(a)}}\n}}\nif(footer){{\n  const serviceHeading=[...footer.querySelectorAll('h3')].find(el=>el.textContent.trim().toLowerCase()==='services');\n  const companyHeading=[...footer.querySelectorAll('h3')].find(el=>el.textContent.trim().toLowerCase()==='company');\n  const target=(serviceHeading?.nextElementSibling?.classList.contains('footer-links')?serviceHeading.nextElementSibling:(companyHeading?.nextElementSibling?.classList.contains('footer-links')?companyHeading.nextElementSibling:null));\n  if(target&&!target.querySelector('a[href="access.html"]')){{const a=document.createElement('a');a.href='access.html';a.textContent='Access Center';target.appendChild(a)}}\n}}\n'''
-write(site_path, site)
+entry = "['access.html','Access','access.html']"
+if entry not in site:
+    anchor = "['contact.html','Contact','contact.html']"
+    if anchor not in site:
+        raise SystemExit('No public contact navigation anchor')
+    write(site_path,site.replace(anchor,entry+','+anchor,1))
 
 # Engagement classification for the new public access route and compatibility URLs.
 measurement_path = "assets/measurement.js"
@@ -62,26 +57,7 @@ if access_url not in sitemap:
     sitemap = sitemap.replace(anchor, entry, 1)
 write(sitemap_path, sitemap)
 
-# Cache-bust the changed global JS assets on every root public HTML page.
-for path in ROOT.glob("*.html"):
-    text = path.read_text(encoding="utf-8")
-    text = text.replace("assets/site.js?v=20260807-p10", f"assets/site.js?v={STAMP}")
-    text = text.replace("assets/site.js?v=20260807-p10-p10", f"assets/site.js?v={STAMP}")
-    text = text.replace("assets/measurement.js?v=20260807-p12", f"assets/measurement.js?v={STAMP}")
-    text = text.replace("assets/measurement.js?v=20260807-p15", f"assets/measurement.js?v={STAMP}")
-    path.write_text(text, encoding="utf-8")
-
-# Preserve future generated vacancy pages on the same navigation version.
-generator_path = "scripts/build_job_pages.py"
-generator = read(generator_path)
-generator = generator.replace("../assets/site.js?v=20260807-p10", f"../assets/site.js?v={STAMP}")
-write(generator_path, generator)
-
-# Future Phase-12 metadata runs must use the current measurement asset version when
-# they add it to a newly created root page.
-phase12_path = "scripts/phase12_search_growth.py"
-phase12 = read(phase12_path)
-phase12 = phase12.replace("assets/measurement.js?v=20260807-p12", f"assets/measurement.js?v={STAMP}")
-write(phase12_path, phase12)
-
-print("Phase 16 access integration applied")
+# The vacancy generator has its own header and runtime.
+if 'href="../access.html"' not in read('scripts/build_job_pages.py'):
+    raise SystemExit('Vacancy template needs an access link')
+print('Access routes verified')

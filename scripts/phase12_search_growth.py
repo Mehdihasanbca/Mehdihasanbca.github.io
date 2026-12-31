@@ -5,7 +5,8 @@ import xml.etree.ElementTree as ET
 ROOT = Path('.')
 BASE = 'https://assignmentvenuecentre.me/'
 OG_IMAGE = BASE + 'assets/avc-logo-intro-poster.png'
-LASTMOD = '2026-08-07'
+from datetime import date
+LASTMOD = date.today().isoformat()
 
 META_PATTERNS = [
     r'<meta\s+property="og:[^"]+"[^>]*>\s*',
@@ -30,6 +31,8 @@ for path in sorted(ROOT.glob('*.html')):
     desc = attr(text, r'<meta\s+name="description"\s+content="([^"]*)"')
     canonical = attr(text, r'<link\s+rel="canonical"\s+href="([^"]+)"')
     existing_robots = attr(text, r'<meta\s+name="robots"\s+content="([^"]*)"')
+    if 'noindex' in existing_robots.lower():
+        continue
     if not (title and desc and canonical):
         raise SystemExit(f'{path.name}: missing title/description/canonical')
 
@@ -64,7 +67,7 @@ for path in sorted(ROOT.glob('*.html')):
     )
     text = text.replace('</head>', social + '</head>', 1)
 
-    if 'assets/measurement.js' not in text:
+    if 'assets/measurement.js' not in text and 'data-intake=' not in text:
         text = text.replace('</body>', '<script src="assets/measurement.js?v=20260807-p20" defer></script></body>', 1)
 
     path.write_text(text, encoding='utf-8')
@@ -79,5 +82,5 @@ for url in root.findall('sm:url', ns):
     lastmod = url.find('sm:lastmod', ns)
     if lastmod is None:
         lastmod = ET.SubElement(url, '{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')
-    lastmod.text = LASTMOD
+        lastmod.text = LASTMOD
 tree.write(sitemap, encoding='utf-8', xml_declaration=True)

@@ -53,7 +53,7 @@ jobs:
             'assets/site.js':["['access.html','Access','access.html']",'Phase 16 access integration'],
             'assets/measurement.js':['access_center','legacy_candidate_access','legacy_candidate_register'],
             'assets/seo.js':["'access.html':'Access Center'"],
-            'scripts/build_job_pages.py':['site.js?v=20260807-p16'],
+            'scripts/build_job_pages.py':['../access.html','../assets/vacancy-page.js'],
           }
           for path,needles in required.items():
             text=body(path)
@@ -71,9 +71,11 @@ jobs:
           tree=ET.parse(root/'sitemap.xml'); ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
           locs={n.text for n in tree.getroot().findall('s:url/s:loc',ns)}
           if 'https://assignmentvenuecentre.me/access.html' not in locs: failures.append('sitemap missing Access Center')
-          for legacy in ['https://assignmentvenuecentre.me/register/candidate','https://assignmentvenuecentre.me/portal/candidate/login','https://assignmentvenuecentre.me/apply.html']:
+          for legacy in ['https://assignmentvenuecentre.me/register/candidate','https://assignmentvenuecentre.me/portal/candidate/login']:
             if legacy in locs: failures.append(f'noindex/compatibility route must stay out of sitemap: {legacy}')
 
+          if 'https://assignmentvenuecentre.me/apply.html' not in locs or 'id="candidate-apply-form"' not in body('apply.html'):
+              failures.append('Current public application route missing')
           result={
             'status':'success' if not failures else 'failed',
             'failures':failures,
@@ -100,7 +102,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add '*.html' assets/site.js assets/measurement.js assets/seo.js sitemap.xml scripts/build_job_pages.py scripts/phase12_search_growth.py sitemap-jobs.xml phase16-static.json
           if [ -d vacancies ]; then git add -A vacancies; fi
-          if ! git diff --cached --quiet; then git commit -m 'Integrate AVC Phase 16 verified access recovery'; git push; fi
+          if ! git diff --cached --quiet; then git commit -m 'Integrate AVC Phase 16 verified access recovery'; git pull --rebase --autostash origin main && git push origin HEAD:main; fi
 
       - name: Verify live Phase 16 routes
         shell: bash
@@ -154,8 +156,7 @@ jobs:
         if: always()
         run: |
           if [ ! -f phase16-status.txt ]; then exit 0; fi
-          git pull --rebase
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add phase16-status.txt phase16-static.json
-          if ! git diff --cached --quiet; then git commit -m 'Record AVC Phase 16 legacy recovery gate'; git push; fi
+          if ! git diff --cached --quiet; then git commit -m 'Record AVC Phase 16 legacy recovery gate'; git pull --rebase --autostash origin main && git push origin HEAD:main; fi

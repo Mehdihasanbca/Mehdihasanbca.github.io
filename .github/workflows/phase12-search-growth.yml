@@ -63,9 +63,15 @@ jobs:
           failures=[]; pages=0
           for p in sorted(Path('.').glob('*.html')):
               if p.name=='404.html': continue
-              pages+=1
               t=p.read_text(encoding='utf-8')
+              if re.search(r'<meta[^>]*name="robots"[^>]*noindex',t,re.I):
+                  if p.name in Path('sitemap.xml').read_text(): failures.append(f'{p.name}: private page in sitemap')
+                  continue
+              pages+=1
               needed=['rel="canonical"','property="og:title"','property="og:description"','property="og:image"','name="twitter:card"','hreflang="en-IN"','hreflang="x-default"','assets/measurement.js']
+              if 'data-intake=' in t:
+                  needed.remove('assets/measurement.js')
+                  if 'assets/intake-v2.js' not in t: failures.append(f'{p.name}: missing form runtime')
               for n in needed:
                   if n not in t: failures.append(f'{p.name}: missing {n}')
               if 'http://' in t: failures.append(f'{p.name}: insecure http reference')
@@ -88,7 +94,8 @@ jobs:
           git add '*.html' sitemap.xml search-verification-status.txt phase12-static.txt
           if ! git diff --cached --quiet; then
             git commit -m "Apply AVC Phase 12 search growth metadata"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
           fi
 
       - name: Wait for GitHub Pages and Cloudflare
@@ -130,11 +137,12 @@ jobs:
       - name: Commit Phase 12 evidence
         if: always()
         run: |
-          git pull --rebase
+          test -f phase12-status.txt || exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add phase12-status.txt
           if ! git diff --cached --quiet; then
             git commit -m "Record AVC Phase 12 search growth status"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
           fi

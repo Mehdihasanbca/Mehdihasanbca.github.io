@@ -27,7 +27,8 @@ if(topbarLinks){
 }
 
 if(siteNav){
-  const navItems=[['./','Home','index.html'],['about.html','About AVC','about.html'],['services.html','Services','services.html'],['jobs.html','Find jobs','jobs.html'],['employers.html','Employers','employers.html'],['guides.html','Guides','guides.html'],['trust-center.html','Trust','trust-center.html'],['contact.html','Contact','contact.html']];
+  // Phase 16 access integration
+  const navItems=[['./','Home','index.html'],['about.html','About AVC','about.html'],['services.html','Services','services.html'],['jobs.html','Find jobs','jobs.html'],['employers.html','Employers','employers.html'],['access.html','Access','access.html'],['trust-center.html','Trust','trust-center.html'],['contact.html','Contact','contact.html']];
   siteNav.innerHTML=navItems.map(([href,label,key])=>`<a href="${new URL(href,avcSiteRoot).href}"${(current===key||(key==='guides.html'&&isGuidePage))?' aria-current="page"':''}>${label}</a>`).join('');
   siteNav.setAttribute('aria-label','Primary navigation');
 }
