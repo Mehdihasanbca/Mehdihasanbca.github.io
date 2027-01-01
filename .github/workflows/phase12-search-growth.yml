@@ -63,13 +63,16 @@ jobs:
           import re,xml.etree.ElementTree as ET,sys
           failures=[]; pages=0
           for p in sorted(Path('.').glob('*.html')):
-              if p.name=='404.html': continue
+              if p.name in ('404.html', 'google948c8604dda767d2.html'): continue
               t=p.read_text(encoding='utf-8')
               if re.search(r'<meta[^>]*name="robots"[^>]*noindex',t,re.I):
                   if p.name in Path('sitemap.xml').read_text(): failures.append(f'{p.name}: private page in sitemap')
                   continue
               pages+=1
               needed=['rel="canonical"','property="og:title"','property="og:description"','property="og:image"','name="twitter:card"','hreflang="en-IN"','hreflang="x-default"','assets/measurement.js']
+              if p.name == 'resume-builder.html':
+                  needed.remove('assets/measurement.js')
+                  if 'assets/measurement.js' in t: failures.append('Unexpected resume tracking')
               if 'data-intake=' in t:
                   needed.remove('assets/measurement.js')
                   if 'assets/intake-v2.js' not in t: failures.append(f'{p.name}: missing form runtime')
