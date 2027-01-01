@@ -7,7 +7,7 @@
   if(!document.querySelector('link[href*="avc-quickbot.css"]')){
     const l=document.createElement('link');
     l.rel='stylesheet';
-    l.href='assets/avc-quickbot.css?v=20260926-q1';
+    l.href='/assets/avc-quickbot.css?v=20260926-q1';
     document.head.appendChild(l);
   }
 
@@ -233,7 +233,7 @@
     );
 
     const waLink = `https://wa.me/919162530999?text=${waText}`;
-    const applyUrl = `apply.html?trade=${encodeURIComponent(tradeData.name)}&source=quickbot`;
+    const applyUrl = `/apply.html?trade=${encodeURIComponent(tradeData.name)}&source=quickbot`;
 
     contentArea.innerHTML = `
       <div class="quickbot-result-card">

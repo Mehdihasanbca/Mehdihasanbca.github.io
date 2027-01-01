@@ -18,8 +18,17 @@
  const names={venue:'Interview venue',sourcing:'Candidate sourcing',sponsor:'Guide sponsorship'}
  const params=new URLSearchParams(location.search),kind=params.get('service'),count=params.get('count')
  if(Object.hasOwn(names,kind))topic.value=kind
+ const placements={trade:'Trade test preparation',cv:'CV and work video tips',interview:'Interview checklists'}
+ const placement=params.get('placement')
+ const chosen=kind==='sponsor'&&Object.hasOwn(placements,placement)?placements[placement]:''
+ const prefixForTopic=()=>names[topic.value]?'[Quote: '+names[topic.value]+'] '+(topic.value==='sponsor'&&chosen?'[Guide: '+chosen+'] ':''):''
+ const summary=document.querySelector('#guideChoice')
  const limit=()=>{
-  const prefix=names[topic.value]?'[Quote: '+names[topic.value]+'] ':''
+  if(summary){
+   summary.hidden=topic.value!=='sponsor'||!chosen
+   summary.textContent=chosen
+  }
+  const prefix=prefixForTopic()
   details.maxLength=1200-prefix.length
   details.setCustomValidity(details.value.length>details.maxLength?'Please shorten the message.':'')
  }
@@ -27,7 +36,7 @@
  topic.addEventListener('change',limit)
  details.addEventListener('input',limit)
  form.addEventListener('formdata',e=>{
-  if(names[topic.value])e.formData.set('details','[Quote: '+names[topic.value]+'] '+details.value.trim())
+  if(names[topic.value])e.formData.set('details',prefixForTopic()+details.value.trim())
  })
  limit()
 })()
