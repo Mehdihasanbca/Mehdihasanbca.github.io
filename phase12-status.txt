@@ -1,6 +1,6 @@
 AVC Phase 12 search growth readiness
 status: success
-live_ok: 80
+live_ok: 82
 live_fail: 0
 failures: 0
 AVC search ownership verification
@@ -84,8 +84,10 @@ https://assignmentvenuecentre.me/interview-checklists/plumber-trade-test.html ->
 https://assignmentvenuecentre.me/blog/gamca-medical-test-guide.html -> 200
 https://assignmentvenuecentre.me/blog/electrician-gulf-interview-questions.html -> 200
 https://assignmentvenuecentre.me/blog/6g-welder-trade-test-guide.html -> 200
+https://assignmentvenuecentre.me/resume-builder.html -> 200
+https://assignmentvenuecentre.me/verification-centre.html -> 200
 https://assignmentvenuecentre.me/sitemap.xml -> 200
 https://assignmentvenuecentre.me/robots.txt -> 200
 https://assignmentvenuecentre.me/assets/measurement.js?v=20260807-p12 -> 200
 https://assignmentvenuecentre.me/assets/seo.js -> 200
-checked_at_utc: 2026-12-31T15:28:45Z
+checked_at_utc: 2027-01-01T07:52:16Z
