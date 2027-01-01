@@ -24,7 +24,7 @@ def attr(text, pattern):
 
 
 for path in sorted(ROOT.glob('*.html')):
-    if path.name == '404.html':
+    if path.name in ('404.html', 'google948c8604dda767d2.html'):
         continue
     text = path.read_text(encoding='utf-8')
     title = attr(text, r'<title>(.*?)</title>')
@@ -67,7 +67,7 @@ for path in sorted(ROOT.glob('*.html')):
     )
     text = text.replace('</head>', social + '</head>', 1)
 
-    if 'assets/measurement.js' not in text and 'data-intake=' not in text:
+    if 'assets/measurement.js' not in text and 'data-intake=' not in text and path.name != 'resume-builder.html':
         text = text.replace('</body>', '<script src="assets/measurement.js?v=20260807-p20" defer></script></body>', 1)
 
     path.write_text(text, encoding='utf-8')

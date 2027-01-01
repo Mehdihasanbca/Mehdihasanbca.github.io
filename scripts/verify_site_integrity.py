@@ -249,6 +249,11 @@ def main() -> int:
     indexable_root: set[Path] = set()
     noindex_root: set[Path] = set()
     for page in root_pages:
+        if page.name == "google948c8604dda767d2.html":
+            if page.read_text(encoding="utf-8").strip() != "google-site-verification: " + page.name:
+                errors.append("Invalid Google ownership file")
+            noindex_root.add(page.resolve())
+            continue
         parser = page_cache.get(page.resolve()) or parse_page(page)
         (noindex_root if is_noindex(parser) else indexable_root).add(page.resolve())
 
